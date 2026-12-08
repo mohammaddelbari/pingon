@@ -1,0 +1,163 @@
+<resources>
+    <!-- نام برنامه -->
+    <string name="app_name">پینگو</string>
+    <string name="app_subtitle">ابزار حرفه‌ای پینگ و مدیریت شبکه</string>
+
+    <!-- ناوبری پایین -->
+    <string name="nav_ping">پینگ</string>
+    <string name="nav_history">تاریخچه</string>
+    <string name="nav_network">شبکه</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <!-- صفحه اصلی (پینگ) -->
+    <string name="ping_host_placeholder">آدرس IP یا دامنه را وارد کنید</string>
+    <string name="ping_host_label">میزبان مقصد (IP یا دامنه)</string>
+    <string name="ping_start">شروع پینگ</string>
+    <string name="ping_stop">توقف</string>
+    <string name="ping_running">در حال ارسال بسته‌ها...</string>
+    <string name="ping_quick_hosts">میزبان‌های پرکاربرد</string>
+    <string name="ping_advanced_settings">تنظیمات پیشرفته</string>
+    <string name="ping_packet_count">تعداد بسته‌ها</string>
+    <string name="ping_packet_size">اندازه بسته (بایت)</string>
+    <string name="ping_interval">فاصله بین بسته‌ها (ثانیه)</string>
+    <string name="ping_timeout">مهلت پاسخ (ثانیه)</string>
+    <string name="ping_run_background">اجرا در پس‌زمینه</string>
+    <string name="ping_show_status_bar">نمایش در نوار وضعیت</string>
+
+    <!-- نتایج زنده -->
+    <string name="ping_live_results">نتایج زنده</string>
+    <string name="ping_col_seq">شماره</string>
+    <string name="ping_col_time">زمان پاسخ</string>
+    <string name="ping_col_ttl">TTL</string>
+    <string name="ping_col_status">وضعیت</string>
+    <string name="ping_status_success">موفق</string>
+    <string name="ping_status_timeout">پایان مهلت</string>
+    <string name="ping_status_failed">ناموفق</string>
+    <string name="ping_empty_title">آماده بررسی اتصال شبکه</string>
+    <string name="ping_empty_subtitle">آدرس IP یا دامنه مورد نظر را وارد کرده و دکمه شروع پینگ را لمس کنید.</string>
+
+    <!-- آمار خلاصه -->
+    <string name="stats_summary_title">آمار خلاصه پینگ</string>
+    <string name="stats_average">میانگین پاسخ</string>
+    <string name="stats_min_max">کمینه / بیشینه</string>
+    <string name="stats_min">کمینه</string>
+    <string name="stats_max">بیشینه</string>
+    <string name="stats_sent_received_lost">ارسالی / دریافتی / ازدست‌رفته</string>
+    <string name="stats_sent">ارسالی</string>
+    <string name="stats_received">دریافتی</string>
+    <string name="stats_lost">ازدست‌رفته</string>
+    <string name="stats_packet_loss">درصد اتلاف بسته</string>
+    <string name="stats_jitter">جیتر (نوسان)</string>
+    <string name="stats_ms_unit">میلی‌ثانیه</string>
+    <string name="stats_bytes_unit">بایت</string>
+    <string name="stats_sec_unit">ثانیه</string>
+
+    <!-- خطاهای اعتبارسنجی و اجرا -->
+    <string name="error_empty_host">لطفاً یک آدرس IP یا نام دامنه وارد کنید.</string>
+    <string name="error_invalid_host">فرمت آدرس IP یا دامنه نامعتبر است.</string>
+    <string name="error_no_internet">اتصال اینترنت برقرار نیست. لطفاً شبکه دستگاه را بررسی کنید.</string>
+    <string name="error_dns_resolution">نام دامنه قابل ترجمه (DNS) نیست. آدرس را بررسی کنید.</string>
+    <string name="error_timeout">پاسخی از میزبان در مهلت مقرر دریافت نشد.</string>
+    <string name="error_unknown">خطای غیرمنتظره در اجرای پینگ رخ داد.</string>
+
+    <!-- تاریخچه و آمار میزبان‌ها -->
+    <string name="history_tab_history">تاریخچه</string>
+    <string name="history_tab_host_stats">آمار میزبان‌ها</string>
+    <string name="history_search_placeholder">جستجو بر اساس آدرس یا تاریخ...</string>
+    <string name="history_filter_all">همه</string>
+    <string name="history_filter_success">موفق</string>
+    <string name="history_filter_issues">دارای اتلاف</string>
+    <string name="history_filter_today">امروز</string>
+    <string name="history_filter_week">هفته اخیر</string>
+    <string name="history_clear_all">پاکسازی کل تاریخچه</string>
+    <string name="history_clear_confirm_title">پاکسازی تاریخچه</string>
+    <string name="history_clear_confirm_message">آیا از حذف تمامی سوابق پینگ اطمینان دارید؟ این عملیات قابل بازگشت نیست.</string>
+    <string name="history_empty_title">هنوز سابقه‌ای ثبت نشده است</string>
+    <string name="history_empty_subtitle">نتایج هر آزمون پینگ به‌صورت خودکار در اینجا ذخیره می‌شود.</string>
+    <string name="history_session_detail_title">جزئیات جلسه پینگ</string>
+    <string name="history_packets_list">فهرست بسته‌ها</string>
+    <string name="history_reping">اجرای مجدد پینگ</string>
+
+    <!-- آمار میزبان‌ها و مقایسه -->
+    <string name="host_stats_trend_title">روند میانگین زمان پاسخ</string>
+    <string name="host_stats_total_tests">تعداد آزمون‌ها</string>
+    <string name="host_stats_best">بهترین زمان</string>
+    <string name="host_stats_worst">بدترین زمان</string>
+    <string name="host_stats_compare_title">مقایسه دو میزبان</string>
+    <string name="host_stats_select_first">انتخاب میزبان اول</string>
+    <string name="host_stats_select_second">انتخاب میزبان دوم</string>
+    <string name="host_stats_empty">برای مشاهده نمودار روند و مقایسه، حداقل یک آزمون پینگ انجام دهید.</string>
+
+    <!-- خلاصه شبکه -->
+    <string name="network_title">اطلاعات و وضعیت شبکه</string>
+    <string name="network_summary_title">خلاصه شبکه</string>
+    <string name="network_type">نوع شبکه</string>
+    <string name="network_type_wifi">وای‌فای (Wi-Fi)</string>
+    <string name="network_type_mobile">داده همراه (Mobile)</string>
+    <string name="network_type_ethernet">اترنت (Ethernet)</string>
+    <string name="network_type_vpn">شبکه خصوصی (VPN)</string>
+    <string name="network_type_none">بدون اتصال</string>
+    <string name="network_status">وضعیت اتصال</string>
+    <string name="network_status_connected">متصل</string>
+    <string name="network_status_disconnected">قطع شده</string>
+    <string name="network_status_limited">محدود (بدون دسترسی اینترنت)</string>
+    <string name="network_ssid">نام شبکه (SSID)</string>
+    <string name="network_ipv4">آدرس IPv4 دستگاه</string>
+    <string name="network_ipv6">آدرس IPv6 دستگاه</string>
+    <string name="network_gateway">آدرس دروازه (Gateway)</string>
+    <string name="network_dns">سرورهای DNS</string>
+    <string name="network_signal">قدرت سیگنال وای‌فای</string>
+    <string name="network_refresh">به‌روزرسانی</string>
+    <string name="network_unavailable">نامشخص</string>
+    <string name="network_monitor_title">پایش دوره‌ای شبکه در پس‌زمینه</string>
+    <string name="network_monitor_subtitle">بررسی خودکار اتصال و هشدار در صورت قطع شبکه یا اتلاف بیش از ۵۰٪ بسته‌ها</string>
+
+    <!-- اعلان‌ها -->
+    <string name="notif_channel_ongoing_name">اجرای پینگ در پس‌زمینه</string>
+    <string name="notif_channel_ongoing_desc">نمایش وضعیت زنده پینگ در حال اجرا در نوار وضعیت</string>
+    <string name="notif_channel_complete_name">تکمیل پینگ</string>
+    <string name="notif_channel_complete_desc">اعلان خلاصه نتایج پس از پایان هر آزمون پینگ</string>
+    <string name="notif_channel_alert_name">هشدارهای شبکه</string>
+    <string name="notif_channel_alert_desc">هشدار هنگام قطع اتصال شبکه یا اتلاف بیش از ۵۰ درصد بسته‌ها</string>
+    <string name="notif_ongoing_title">پینگو در حال اجراست</string>
+    <string name="notif_ongoing_text">پینگ به %1$s — میانگین: %2$s میلی‌ثانیه</string>
+    <string name="notif_ongoing_starting">پینگ به %1$s — در حال آغاز...</string>
+    <string name="notif_complete_title">پینگ تکمیل شد</string>
+    <string name="notif_complete_text">پینگ تکمیل شد — %1$s موفق از %2$s</string>
+    <string name="notif_alert_disconnect_title">هشدار قطع اتصال شبکه</string>
+    <string name="notif_alert_disconnect_text">اتصال شبکه دستگاه در حین پایش قطع شد.</string>
+    <string name="notif_alert_high_loss_title">هشدار اتلاف بالای بسته‌ها</string>
+    <string name="notif_alert_high_loss_text">بیش از ۵۰٪ بسته‌ها در پینگ به %1$s از دست رفت (%2$s٪ اتلاف).</string>
+
+    <!-- تنظیمات -->
+    <string name="settings_title">تنظیمات برنامه</string>
+    <string name="settings_appearance">ظاهر و پوسته</string>
+    <string name="settings_theme_mode">حالت نمایش</string>
+    <string name="settings_theme_system">هماهنگ با سیستم</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">تاریک</string>
+    <string name="settings_dynamic_color">رنگ پویا (Material You)</string>
+    <string name="settings_dynamic_color_desc">تطبیق رنگ‌های برنامه با تصویر پس‌زمینه سیستم (اندروید ۱۲+)</string>
+    <string name="settings_notifications">اعلان‌ها و پس‌زمینه</string>
+    <string name="settings_notif_permission">مجوز ارسال اعلان</string>
+    <string name="settings_notif_granted">فعال است</string>
+    <string name="settings_notif_request">درخواست مجوز</string>
+    <string name="settings_about">درباره پینگو</string>
+    <string name="settings_version">نسخه ۱.۰.۰</string>
+    <string name="settings_font_credit">فونت فارسی: وزیرمتن (Vazirmatn - OFL)</string>
+
+    <!-- اقدامات عمومی و دسترس‌پذیری -->
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_confirm">تأیید</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_copy">کپی</string>
+    <string name="cd_app_logo">لوگوی برنامه پینگو</string>
+    <string name="cd_settings">باز کردن تنظیمات</string>
+    <string name="cd_history">باز کردن تاریخچه</string>
+    <string name="cd_expand_advanced">باز یا بسته کردن تنظیمات پیشرفته</string>
+    <string name="cd_clear_input">پاک کردن متن</string>
+    <string name="cd_refresh_network">به‌روزرسانی اطلاعات شبکه</string>
+    <string name="cd_delete_item">حذف این مورد</string>
+    <string name="cd_back">بازگشت به صفحه قبل</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "پینگو",
+  "description": "ابزار حرفه‌ای پینگ، پایش شبکه و تحلیل تأخیر به زبان فارسی با رابط کاربری راست‌به‌چپ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
