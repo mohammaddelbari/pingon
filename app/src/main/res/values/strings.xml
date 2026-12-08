@@ -144,7 +144,6 @@
     <string name="settings_notif_request">درخواست مجوز</string>
     <string name="settings_about">درباره پینگو</string>
     <string name="settings_version">نسخه ۱.۰.۰</string>
-    <string name="settings_font_credit">فونت فارسی: وزیرمتن (Vazirmatn - OFL)</string>
 
     <!-- اقدامات عمومی و دسترس‌پذیری -->
     <string name="action_delete">حذف</string>
